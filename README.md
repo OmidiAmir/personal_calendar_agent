@@ -7,6 +7,7 @@ ask questions and add events through Telegram.
 ## Roadmap
 
 - [x] Project structure
+- [x] Connect to an iCloud calendar through a read-only link
 - [ ] Read events from one calendar
 - [ ] Copy events to Google Calendar
 - [ ] Handle changed and cancelled events
@@ -24,6 +25,10 @@ copy .env.example .env
 ```
 
 Then add your own keys to `.env`.
+
+To connect an iCloud calendar, turn on **Public Calendar** on icloud.com, copy
+the link and save it as `APPLE_CALENDAR_URL` in `.env`. Anyone with this link
+can read the calendar, so keep it private.
 
 ## Privacy
 
