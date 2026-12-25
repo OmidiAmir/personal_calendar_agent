@@ -1,9 +1,9 @@
-# Assistant
+# Personal Calendar Agent
 
-A small personal assistant that brings my calendars together in Google Calendar.
+Copies events from several calendars into Google Calendar, and will let me
+ask questions and add events through Telegram.
 
-> Work in progress. Features are added step by step.
-
+> Work in progress. The AI agent is planned; see the roadmap below.
 ## Roadmap
 
 - [x] Project structure
