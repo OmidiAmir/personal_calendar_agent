@@ -5,14 +5,18 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "personal-calendar-agent"
 version = "0.1.0"
-description = "A small personal calendar assistant"
+description = "Copies events from several calendars into Google Calendar"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "python-dotenv",
     "requests",
+    "icalendar",
+    "recurring-ical-events",
 ]
+
+[project.optional-dependencies]
+dev = ["pytest"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
-

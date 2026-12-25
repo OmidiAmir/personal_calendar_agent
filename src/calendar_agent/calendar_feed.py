@@ -22,3 +22,5 @@ if __name__ == "__main__":
     load_dotenv()
     calendar_text = download_calendar(os.environ["APPLE_CALENDAR_URL"])
     print("Connected. Events found:", calendar_text.count("BEGIN:VEVENT"))
+
+    print(calendar_text[:1000])

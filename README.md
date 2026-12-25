@@ -33,3 +33,12 @@ can read the calendar, so keep it private.
 ## Privacy
 
 Keys, calendar links and personal data stay in `.env` and `data/`, which are not uploaded.
+
+## Usage
+
+```powershell
+python -m calendar_agent.events   # show the next 30 days
+python -m pytest                  # run the tests
+```
+
+
