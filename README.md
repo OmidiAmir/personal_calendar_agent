@@ -9,8 +9,8 @@ ask questions and add events through Telegram.
 - [x] Project structure
 - [x] Connect to an iCloud calendar through a read-only link
 - [x] Connect to Google Calendar with limited access
-- [ ] Read events from one calendar
-- [ ] Copy events to Google Calendar
+- [x] Read events from one calendar
+- [x] Copy events to Google Calendar
 - [ ] Handle changed and cancelled events
 - [ ] Run every hour
 - [ ] Telegram messages
@@ -46,4 +46,5 @@ python -m calendar_agent.events   # show the next 30 days
 python -m pytest                  # run the tests
 ```
 
-
+python -m calendar_agent.copy_events          # preview only
+python -m calendar_agent.copy_events --copy   # copy to Google Calendar
